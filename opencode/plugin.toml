@@ -1,0 +1,38 @@
+id = "kurolab"
+name = "KuroLab"
+version = "1.3.0"
+contract = "1.22"
+entry = "gui.ts"
+description = "Native KuroLab: 24 themes, 1,152 animated stickers, gallery and chat reactions"
+
+[[stores]]
+name = "pet"
+scope = "global"
+
+[[stores]]
+name = "manual"
+scope = "global"
+
+[[stores]]
+name = "pos"
+scope = "global"
+
+[[stores]]
+name = "skit"
+scope = "global"
+
+[[stores]]
+name = "sound"
+scope = "global"
+
+[[stores]]
+name = "enabled"
+scope = "global"
+
+[[stores]]
+name = "animated"
+scope = "global"
+
+[[stores]]
+name = "size"
+scope = "global"

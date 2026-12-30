@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="ccFlyFur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8"/><stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="ccFlyHoodie" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/><stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <filter id="ccFlyGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.2" flood-color="#4ade80" flood-opacity="0.75"/>
+    </filter>
+    <filter id="ccFlySoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.4"/>
+    </filter>
+
+    <style>
+      .ccFly-bob { transform-origin: 60px 70px; animation: ccFlybob 2s ease-in-out infinite ; }
+      @keyframes ccFlybob { 0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)} }      .ccFly-wingL { transform-origin: 40px 78px; animation: ccFlywingL 0.32s ease-in-out infinite ; }
+      @keyframes ccFlywingL { 0%,100%{transform:rotate(-18deg)}50%{transform:rotate(22deg)} }      .ccFly-wingR { transform-origin: 80px 78px; animation: ccFlywingR 0.32s ease-in-out infinite ; }
+      @keyframes ccFlywingR { 0%,100%{transform:rotate(18deg)}50%{transform:rotate(-22deg)} }      .ccFly-tail { transform-origin: 82px 98px; animation: ccFlytail 1.2s ease-in-out infinite alternate ; }
+      @keyframes ccFlytail { 0%{transform:rotate(-12deg)}100%{transform:rotate(16deg)} }      .ccFly-cloud { transform-origin: 0px 0px; animation: ccFlycloud 4s linear infinite ; }
+      @keyframes ccFlycloud { 0%{transform:translateX(120px)}100%{transform:translateX(-120px)} }
+    </style>
+  </defs>
+  <g class="ccFly-cloud">  <g transform="translate(20 30) scale(0.65)" opacity="0.8">
+    <ellipse cx="0" cy="0" rx="18" ry="8" fill="#f8fafc"/>
+    <circle cx="-9" cy="-4" r="8" fill="#f8fafc"/><circle cx="2" cy="-7" r="10" fill="#ffffff"/><circle cx="12" cy="-3" r="7" fill="#f8fafc"/>
+    <ellipse cx="0" cy="4" rx="20" ry="5" fill="#cbd5e1" opacity="0.5"/>
+  </g>  <g transform="translate(100 90) scale(0.5)" opacity="0.65">
+    <ellipse cx="0" cy="0" rx="18" ry="8" fill="#f8fafc"/>
+    <circle cx="-9" cy="-4" r="8" fill="#f8fafc"/><circle cx="2" cy="-7" r="10" fill="#ffffff"/><circle cx="12" cy="-3" r="7" fill="#f8fafc"/>
+    <ellipse cx="0" cy="4" rx="20" ry="5" fill="#cbd5e1" opacity="0.5"/>
+  </g></g>
+  <ellipse cx="60" cy="114" rx="18" ry="3" fill="#020617" opacity="0.22"/>
+  <g class="ccFly-wingL"><path d="M 40 78 Q 14 62 12 82 Q 20 90 40 84 Z" fill="#f8fafc" stroke="#0f172a" stroke-width="1"/></g>
+  <g class="ccFly-wingR"><path d="M 80 78 Q 106 62 108 82 Q 100 90 80 84 Z" fill="#f8fafc" stroke="#0f172a" stroke-width="1"/></g>
+    <path class="ccFly-tail" d="M 82 98 Q 104 92 100 68 Q 98 60 93 64 Q 98 84 80 92 Z" fill="url(#ccFlyFur)" stroke="#0f172a" stroke-width="1"/>
+    <g class="ccFly-bob">
+      <path d="M 34 106 Q 32 76 60 72 Q 88 76 86 106 Z" fill="url(#ccFlyHoodie)" stroke="#14532d" stroke-width="1.2"/>
+      <path d="M 54 76 L 56 88 M 66 76 L 64 88" stroke="#bbf7d0" stroke-width="1.6" stroke-linecap="round"/>
+      <rect x="48" y="90" width="24" height="12" rx="4" fill="#052e16" stroke="#4ade80" stroke-width="1"/>
+      <text x="60" y="98.5" font-size="7" font-weight="900" fill="#4ade80" text-anchor="middle" font-family="Consolas, monospace">&lt;/&gt;</text>
+    </g>
+    <g class=""><path d="M 36 82 L 22 62" stroke="url(#ccFlyHoodie)" stroke-width="8" stroke-linecap="round"/><ellipse cx="21" cy="59" rx="6" ry="4.8" transform="rotate(-28 21 59)" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.1"/><circle cx="21" cy="59.5" r="1.8" fill="#fda4af"/></g>
+    <g class=""><path d="M 84 82 L 98 62" stroke="url(#ccFlyHoodie)" stroke-width="8" stroke-linecap="round"/><ellipse cx="99" cy="59" rx="6" ry="4.8" transform="rotate(28 99 59)" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.1"/><circle cx="99" cy="59.5" r="1.8" fill="#fda4af"/></g>
+    <g>
+      <polygon points="38,40 40,16 54,32" fill="url(#ccFlyFur)" stroke="#0f172a" stroke-width="1"/>
+      <polygon points="82,40 80,16 66,32" fill="url(#ccFlyFur)" stroke="#0f172a" stroke-width="1"/>
+      <polygon points="42,35 43,22 51,31" fill="#fda4af"/>
+      <polygon points="78,35 77,22 69,31" fill="#fda4af"/>
+      <ellipse cx="60" cy="50" rx="25" ry="22" fill="url(#ccFlyFur)" stroke="#0f172a" stroke-width="1.2"/>
+      <path d="M 54 30 L 55 37 M 60 29 L 60 37 M 66 30 L 65 37" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="60" cy="60" rx="11" ry="7.5" fill="#e2e8f0"/>
+      <path d="M 57.5 55.5 L 62.5 55.5 L 60 58.5 Z" fill="#fb7185"/>
+      <path d="M 46 58 L 34 56 M 46 61 L 34 62 M 74 58 L 86 56 M 74 61 L 86 62" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+    </g>
+    <ellipse cx="40" cy="58" rx="4.5" ry="2.8" fill="#fb7185" opacity="0.45"/><ellipse cx="80" cy="58" rx="4.5" ry="2.8" fill="#fb7185" opacity="0.45"/>
+    <path d="M 45 49 Q 49.5 43 54 49" fill="none" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 66 49 Q 70.5 43 75 49" fill="none" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
+    <g>
+      <rect x="41" y="41" width="17" height="13" rx="4" fill="#4ade80" fill-opacity="0.16" stroke="#334155" stroke-width="2.2"/>
+      <rect x="62" y="41" width="17" height="13" rx="4" fill="#4ade80" fill-opacity="0.16" stroke="#334155" stroke-width="2.2"/>
+      <line x1="58" y1="46" x2="62" y2="46" stroke="#334155" stroke-width="2"/>
+    </g>
+    <path d="M 54 61 Q 60 70 66 61 Z" fill="#fb7185"/><path d="M 54 61 Q 60 64 66 61" fill="none" stroke="#fff" stroke-width="1.6"/>
+
+</svg>

@@ -362,3 +362,9 @@ See the full license terms in [**LICENSE**](./LICENSE) *(© 2026 KuroLab — All
 > **Disclaimer:** KuroLab is an independent community UI customization project and is **not affiliated with, endorsed by, or sponsored by Google**. It applies local UI & audio customizations only, collects zero data, and is 100% reversible anytime via `KuroLab-Setup.exe`.
 
 </details>
+
+---
+
+## OpenCode Desktop port
+
+B?n port sang OpenCode Desktop (Rune) n?m trong [`opencode/`](./opencode/README.md): plugin native 24 theme, overlay linh v?t, b?ng ch?n `/kurolab`, 1.152 WebP ??ng v? 1.152 SVG ngu?n. H??ng d?n c?i ??t, d?ng l?i animation v? ki?m tra n?m trong [opencode/README.md](./opencode/README.md).

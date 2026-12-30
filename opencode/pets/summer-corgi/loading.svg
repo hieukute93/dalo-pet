@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="ksucoload_sctFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <style>
+      /* Corgi đeo kính râm hì hục xúc cát đắp Lâu Đài Cát Mùa Hè! */
+      .ksucoload_sct-dog { transform-origin: 42px 102px; animation: sctDigBob 0.42s ease-in-out infinite alternate; }
+      .ksucoload_sct-shovel { transform-origin: 56px 78px; animation: sctScoop 0.42s ease-in-out infinite alternate; }
+      .ksucoload_sct-sand1 { animation: sctSandFly1 0.65s ease-out infinite; }
+      .ksucoload_sct-sand2 { animation: sctSandFly2 0.65s ease-out -0.32s infinite; }
+      .ksucoload_sct-flag { transform-origin: 88px 54px; animation: sctFlagWave 0.8s ease-in-out infinite alternate; }
+
+      @keyframes sctDigBob {
+        0% { transform: translateY(0) rotate(-2deg); }
+        100% { transform: translateY(-3px) rotate(3deg); }
+      }
+      @keyframes sctScoop {
+        0% { transform: rotate(-22deg); }
+        100% { transform: rotate(24deg); }
+      }
+      @keyframes sctSandFly1 {
+        0% { opacity: 0; transform: translate(72px, 86px) scale(0.5); }
+        45% { opacity: 1; }
+        100% { opacity: 0; transform: translate(62px, 60px) scale(1.1); }
+      }
+      @keyframes sctSandFly2 {
+        0% { opacity: 0; transform: translate(76px, 84px) scale(0.5); }
+        45% { opacity: 1; }
+        100% { opacity: 0; transform: translate(98px, 62px) scale(1.1); }
+      }
+      @keyframes sctFlagWave {
+        0% { transform: skewY(-6deg); }
+        100% { transform: skewY(6deg); }
+      }
+          .ksucoload-wrap { transform-origin: 60px 104px; animation: ksucoloadwrap 2.2s ease-in-out infinite ; }
+      @keyframes ksucoloadwrap { 0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)} }      .ksucoload-float { transform-origin: 60px 30px; animation: ksucoloadfloat 2.4s ease-in-out infinite ; }
+      @keyframes ksucoloadfloat { 0%,100%{transform:translateY(0) scale(0.9);opacity:0.6}50%{transform:translateY(-7px) scale(1.15);opacity:1} }      .ksucoload-pulse { transform-origin: 60px 60px; animation: ksucoloadpulse 1.6s ease-in-out infinite ; }
+      @keyframes ksucoloadpulse { 0%,100%{transform:scale(0.9);opacity:0.7}50%{transform:scale(1.14);opacity:1} }      .ksucoload-shake { transform-origin: 60px 60px; animation: ksucoloadshake 0.28s linear infinite ; }
+      @keyframes ksucoloadshake { 0%,100%{transform:translateX(0)}25%{transform:translateX(-1.6px)}75%{transform:translateX(1.6px)} }      .ksucoload-spin { transform-origin: 60px 30px; animation: ksucoloadspin 1.8s linear infinite ; }
+      @keyframes ksucoloadspin { 0%{transform:rotate(0deg)}100%{transform:rotate(360deg)} }      .ksucoload-backspin { transform-origin: 60px 30px; animation: ksucoloadbackspin 2.1s linear infinite reverse ; }
+      @keyframes ksucoloadbackspin { 0%{transform:rotate(0deg)}100%{transform:rotate(360deg)} }      .ksucoload-fall { transform-origin: 60px 20px; animation: ksucoloadfall 2.2s ease-in-out infinite ; }
+      @keyframes ksucoloadfall { 0%{opacity:0;transform:translateY(-8px) rotate(0deg)}30%,70%{opacity:1;transform:translateY(2px) rotate(20deg)}100%{opacity:0;transform:translateY(12px) rotate(50deg)} }
+    </style>
+  </defs>
+<g class="ksucoload-wrap">
+
+
+  <!-- Golden beach sand mound -->
+  <ellipse cx="62" cy="106" rx="46" ry="7" fill="#fde68a" stroke="#d97706" stroke-width="1.4"/>
+
+  <!-- Corgi digging on the left -->
+  <g class="ksucoload_sct-dog">
+    <rect x="24" y="68" width="36" height="30" rx="12" fill="#06b6d4" stroke="#0e7490" stroke-width="1.8"/>
+    <polygon points="24,44 20,20 38,34" fill="url(#ksucoload_sctFur)" stroke="#78350f" stroke-width="1.8"/>
+    <polygon points="60,44 66,20 48,34" fill="url(#ksucoload_sctFur)" stroke="#78350f" stroke-width="1.8"/>
+    <ellipse cx="42" cy="50" rx="22" ry="19" fill="url(#ksucoload_sctFur)" stroke="#78350f" stroke-width="2"/>
+    <ellipse cx="44" cy="56" rx="13" ry="11" fill="#fffbeb"/>
+    <!-- Cool Sunglasses pushed onto forehead + Happy focused eyes -->
+    <rect x="28" y="34" width="13" height="7" rx="2" fill="#0f172a"/>
+    <rect x="45" y="34" width="13" height="7" rx="2" fill="#0f172a"/>
+    <line x1="41" y1="37" x2="45" y2="37" stroke="#0f172a" stroke-width="2"/>
+    <circle cx="36" cy="49" r="3.2" fill="#1e293b"/>
+    <circle cx="52" cy="49" r="3.2" fill="#1e293b"/>
+    <ellipse cx="45" cy="55" rx="3.4" ry="2.4" fill="#1e293b"/>
+    <path d="M42 60 Q45 65 48 60 Z" fill="#fb7185"/>
+
+    <!-- Red Plastic Beach Shovel scooping sand -->
+    <g class="ksucoload_sct-shovel">
+      <ellipse cx="56" cy="78" rx="5" ry="4" fill="#fffbeb" stroke="#78350f" stroke-width="1.6"/>
+      <line x1="56" y1="78" x2="72" y2="86" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M70 82 L80 86 L76 93 L67 88 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.4"/>
+    </g>
+  </g>
+
+  <!-- Cute Sandcastle with Red Flag va Starfish on the right -->
+  <g>
+    <rect x="74" y="80" width="28" height="22" rx="2" fill="#fcd34d" stroke="#b45309" stroke-width="1.8"/>
+    <rect x="81" y="66" width="14" height="15" rx="1.5" fill="#fde047" stroke="#b45309" stroke-width="1.6"/>
+    <!-- Castle battlements va door -->
+    <rect x="74" y="76" width="6" height="5" fill="#fcd34d" stroke="#b45309" stroke-width="1.4"/>
+    <rect x="96" y="76" width="6" height="5" fill="#fcd34d" stroke="#b45309" stroke-width="1.4"/>
+    <path d="M84 102 L84 92 A4 4 0 0 1 92 92 L92 102 Z" fill="#92400e"/>
+    <!-- Flag on top -->
+    <line x1="88" y1="66" x2="88" y2="50" stroke="#78350f" stroke-width="1.8"/>
+    <polygon class="ksucoload_sct-flag" points="88,50 101,54 88,58" fill="#f43f5e"/>
+    <!-- Pink starfish decoration -->
+    <circle cx="98" cy="96" r="3.5" fill="#fb7185"/>
+  </g>
+
+  <!-- Flying Sand Puffs -->
+  <g class="ksucoload_sct-sand1"><circle cx="0" cy="0" r="2.8" fill="#fde047"/></g>
+  <g class="ksucoload_sct-sand2"><circle cx="0" cy="0" r="2.5" fill="#fbbf24"/></g>
+
+</g>
+<g class="ksucoload-spin"><circle cx="100" cy="26" r="8" fill="none" stroke="#bbf7d0" stroke-width="2.4" stroke-dasharray="14 10"/><circle cx="100" cy="26" r="4" fill="#4ade80" opacity="0.4"/></g>
+</svg>

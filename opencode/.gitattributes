@@ -1,0 +1,3 @@
+# Keep vector sources byte-exact so animation-index.json SHA-256 digests stay valid.
+*.svg -text
+*.webp binary

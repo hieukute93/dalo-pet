@@ -1,0 +1,768 @@
+/* ========================================================
+   PER-CHARACTER UNIQUE IDLE + STAGE SCENE GLOW EFFECTS
+   ======================================================== */
+
+/* 1. Rồng Ngọc (jade-dragon): Thần Long bay lượn xuyên qua mây lớn & mây nhỏ */
+body[data-ag-theme="jade-dragon"] .ag-bubble-sticker,
+body[data-ag-theme="jade-dragon"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="jade-dragon"] .ag-card-sticker {
+  animation: agIdleDragon 3.6s ease-in-out infinite !important;
+}
+@keyframes agIdleDragon {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(0, -7px) rotate(-4deg); }
+}
+body[data-ag-theme="jade-dragon"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="jade-dragon"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="jade-dragon"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.45)) drop-shadow(0 0 10px rgba(16,185,129,0.65)) !important;
+}
+
+/* 2. Phượng Hoàng Lửa (fire-phoenix): Sải cánh lửa bay qua mây lửa & mặt trời */
+body[data-ag-theme="fire-phoenix"] .ag-bubble-sticker,
+body[data-ag-theme="fire-phoenix"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="fire-phoenix"] .ag-card-sticker {
+  animation: agIdlePhoenix 2.6s ease-in-out infinite !important;
+}
+@keyframes agIdlePhoenix {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  50% { transform: translateY(-8px) scale(1.06, 0.96); }
+}
+body[data-ag-theme="fire-phoenix"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="fire-phoenix"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="fire-phoenix"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.45)) drop-shadow(0 0 12px rgba(236,72,153,0.7)) !important;
+}
+
+/* 3. Phi Hành Gia Thiên Hà (space-astronaut): Bật Jetpack bay lượn giữa Sao Thổ & các hành tinh */
+body[data-ag-theme="space-astronaut"] .ag-bubble-sticker,
+body[data-ag-theme="space-astronaut"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="space-astronaut"] .ag-card-sticker {
+  animation: agIdleAstro 4.0s ease-in-out infinite !important;
+}
+@keyframes agIdleAstro {
+  0%, 100% { transform: translate(0, 0) rotate(-5deg); }
+  50% { transform: translate(0, -9px) rotate(6deg); }
+}
+body[data-ag-theme="space-astronaut"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="space-astronaut"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="space-astronaut"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 12px rgba(56,189,248,0.75)) !important;
+}
+
+/* 4. Phù Thủy Ánh Trăng (moon-witch): Cưỡi chổi bay qua trăng lưỡi liềm & tòa tháp */
+body[data-ag-theme="moon-witch"] .ag-bubble-sticker,
+body[data-ag-theme="moon-witch"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="moon-witch"] .ag-card-sticker {
+  animation: agIdleWitch 3.4s ease-in-out infinite !important;
+}
+@keyframes agIdleWitch {
+  0%, 100% { transform: translate(0, 0) rotate(2deg); }
+  50% { transform: translate(0, -7px) rotate(-5deg); }
+}
+body[data-ag-theme="moon-witch"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="moon-witch"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="moon-witch"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 12px rgba(168,85,247,0.75)) !important;
+}
+
+/* 5. Hồ Ly Chibi (fox-chibi): Phóng qua cổng Torii & đèn lồng lửa hồ ly */
+body[data-ag-theme="fox-chibi"] .ag-bubble-sticker,
+body[data-ag-theme="fox-chibi"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="fox-chibi"] .ag-card-sticker {
+  animation: agIdleFox 2.8s ease-in-out infinite !important;
+}
+@keyframes agIdleFox {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(0, -6px) rotate(-4deg); }
+}
+body[data-ag-theme="fox-chibi"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="fox-chibi"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="fox-chibi"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 10px rgba(255,122,48,0.7)) !important;
+}
+
+/* 6. Mèo Than (black-cat): Phóng trên mái nhà đêm trăng vờn cuộn len vàng */
+body[data-ag-theme="black-cat"] .ag-bubble-sticker,
+body[data-ag-theme="black-cat"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="black-cat"] .ag-card-sticker {
+  animation: agIdleCat 3.0s ease-in-out infinite !important;
+}
+@keyframes agIdleCat {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  50% { transform: translateY(-6px) scale(0.96, 1.05); }
+}
+body[data-ag-theme="black-cat"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="black-cat"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="black-cat"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 10px rgba(245,158,11,0.7)) !important;
+}
+
+/* 7. Cú Thông Thái Cổ Thư (wise-owl): Bay qua đỉnh núi cổ phong & đèn lồng */
+body[data-ag-theme="wise-owl"] .ag-bubble-sticker,
+body[data-ag-theme="wise-owl"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="wise-owl"] .ag-card-sticker {
+  animation: agIdleOwl 3.4s ease-in-out infinite !important;
+}
+@keyframes agIdleOwl {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+body[data-ag-theme="wise-owl"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="wise-owl"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="wise-owl"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 10px rgba(251,191,36,0.7)) !important;
+}
+
+/* 8. Robot AI Tối Giản (ai-robot): Lướt ván từ trường giữa 2 cổng Hologram */
+body[data-ag-theme="ai-robot"] .ag-bubble-sticker,
+body[data-ag-theme="ai-robot"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="ai-robot"] .ag-card-sticker {
+  animation: agIdleBot 2.6s ease-in-out infinite !important;
+}
+@keyframes agIdleBot {
+  0%, 100% { transform: translateY(0); filter: drop-shadow(0 3px 5px rgba(56,189,248,0.35)); }
+  50% { transform: translateY(-8px); filter: drop-shadow(0 8px 12px rgba(56,189,248,0.75)); }
+}
+body[data-ag-theme="ai-robot"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="ai-robot"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="ai-robot"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 12px rgba(56,189,248,0.75)) !important;
+}
+
+/* 9. Thỏ Ngọc Anh Đào (sakura-bunny): Nhảy qua rừng hoa anh đào nở rộ */
+body[data-ag-theme="sakura-bunny"] .ag-bubble-sticker,
+body[data-ag-theme="sakura-bunny"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="sakura-bunny"] .ag-card-sticker {
+  animation: agIdleBunny 1.8s cubic-bezier(0.28, 0.84, 0.42, 1) infinite !important;
+}
+@keyframes agIdleBunny {
+  0%, 100% { transform: translate(0, 2px) scale(1.08, 0.90); }
+  45% { transform: translate(0, -10px) scale(0.95, 1.08); }
+}
+body[data-ag-theme="sakura-bunny"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="sakura-bunny"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="sakura-bunny"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.45)) drop-shadow(0 0 10px rgba(251,113,133,0.75)) !important;
+}
+
+/* 10. Cá Mập Đại Dương (ocean-shark): Vây cá rẽ sóng sau đoạn chat rồi nhảy vọt lên không trung! */
+body[data-ag-theme="ocean-shark"] .ag-bubble-sticker,
+body[data-ag-theme="ocean-shark"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="ocean-shark"] .ag-card-sticker {
+  animation: agIdleShark 3.0s ease-in-out infinite !important;
+}
+@keyframes agIdleShark {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+body[data-ag-theme="ocean-shark"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="ocean-shark"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="ocean-shark"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.45)) drop-shadow(0 0 12px rgba(34,211,238,0.8)) !important;
+}
+
+/* 11. Chốt Gangster (gangster-pawn): Xe cầm chùy lao tới -> Chốt hóa Hậu rút súng bắn bay Xe! */
+body[data-ag-theme="gangster-pawn"] .ag-bubble-sticker,
+body[data-ag-theme="gangster-pawn"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="gangster-pawn"] .ag-card-sticker {
+  animation: agIdlePawn 2.4s ease-in-out infinite !important;
+}
+@keyframes agIdlePawn {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+body[data-ag-theme="gangster-pawn"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="gangster-pawn"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="gangster-pawn"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.6)) drop-shadow(0 0 8px rgba(255,255,255,0.45)) !important;
+}
+
+/* 12. Cánh Cụt Băng Tuyết (ice-penguin): Trượt bụng & nhảy qua các tảng băng nổi */
+body[data-ag-theme="ice-penguin"] .ag-bubble-sticker,
+body[data-ag-theme="ice-penguin"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="ice-penguin"] .ag-card-sticker {
+  animation: agIdlePenguin 2.2s ease-in-out infinite !important;
+}
+@keyframes agIdlePenguin {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: translateY(-4px) rotate(6deg); }
+}
+body[data-ag-theme="ice-penguin"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="ice-penguin"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="ice-penguin"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.45)) drop-shadow(0 0 12px rgba(96,165,250,0.8)) !important;
+}
+
+/* 13. Người Tuyết Giáng Sinh (noel-snowman): Cưỡi tuần lộc mũi đỏ phát quà qua rừng thông Noel */
+body[data-ag-theme="noel-snowman"] .ag-bubble-sticker,
+body[data-ag-theme="noel-snowman"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="noel-snowman"] .ag-card-sticker {
+  animation: agIdleSnowman 2.6s ease-in-out infinite !important;
+}
+@keyframes agIdleSnowman {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-6px) rotate(3deg); }
+}
+body[data-ag-theme="noel-snowman"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="noel-snowman"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="noel-snowman"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 12px rgba(250,204,21,0.75)) !important;
+}
+
+/* 14. Kỳ Lân Múa Tết (tet-lion): Nhảy Mai Hoa Thung hái Lộc đầu xuân */
+body[data-ag-theme="tet-lion"] .ag-bubble-sticker,
+body[data-ag-theme="tet-lion"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="tet-lion"] .ag-card-sticker {
+  animation: agIdleTetLion 2.2s ease-in-out infinite !important;
+}
+@keyframes agIdleTetLion {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-7px) rotate(4deg); }
+}
+body[data-ag-theme="tet-lion"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="tet-lion"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="tet-lion"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.55)) drop-shadow(0 0 14px rgba(250,204,21,0.85)) !important;
+}
+
+/* 15. Mèo Code Dạo (code-cat): Cưỡi con trỏ chuột đi bắt bug */
+body[data-ag-theme="code-cat"] .ag-bubble-sticker,
+body[data-ag-theme="code-cat"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="code-cat"] .ag-card-sticker {
+  animation: agIdleCodeCat 3s ease-in-out infinite !important;
+}
+@keyframes agIdleCodeCat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-4px) rotate(-2deg); }
+}
+body[data-ag-theme="code-cat"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="code-cat"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="code-cat"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.55)) drop-shadow(0 0 12px rgba(34,197,94,0.7)) !important;
+}
+
+/* 16. Pixel Hiệp Sĩ 8-bit (pixel-knight): Chạy side-scroll nhảy qua ống nước & cụng gạch rơi xu */
+body[data-ag-theme="pixel-knight"] .ag-bubble-sticker,
+body[data-ag-theme="pixel-knight"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="pixel-knight"] .ag-card-sticker {
+  animation: agIdlePixelKnight 0.9s steps(2) infinite !important;
+  image-rendering: pixelated !important;
+}
+@keyframes agIdlePixelKnight {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-4px); }
+}
+body[data-ag-theme="pixel-knight"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="pixel-knight"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="pixel-knight"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.6)) drop-shadow(0 0 10px rgba(250,204,21,0.8)) !important;
+}
+
+/* 17. Cá Voi Mây (cloud-whale): Bơi ngang giữa đảo nổi hoàng hôn & quẫy đuôi tạo mây */
+body[data-ag-theme="cloud-whale"] .ag-bubble-sticker,
+body[data-ag-theme="cloud-whale"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="cloud-whale"] .ag-card-sticker {
+  animation: agIdleCloudWhale 3.6s ease-in-out infinite !important;
+}
+@keyframes agIdleCloudWhale {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-7px) rotate(3deg); }
+}
+body[data-ag-theme="cloud-whale"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="cloud-whale"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="cloud-whale"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.45)) drop-shadow(0 0 14px rgba(244,114,182,0.8)) !important;
+}
+
+/* 18. Bí Ngô Ma Trơi (halloween-pumpkin): Ma con thả kẹo & cưỡi chổi bay qua nghĩa địa trăng máu */
+body[data-ag-theme="halloween-pumpkin"] .ag-bubble-sticker,
+body[data-ag-theme="halloween-pumpkin"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="halloween-pumpkin"] .ag-card-sticker {
+  animation: agIdlePumpkin 2.6s ease-in-out infinite !important;
+}
+@keyframes agIdlePumpkin {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-6px) rotate(3deg); }
+}
+body[data-ag-theme="halloween-pumpkin"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="halloween-pumpkin"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="halloween-pumpkin"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.55)) drop-shadow(0 0 14px rgba(249,115,22,0.85)) !important;
+}
+
+/* 19. Cá Chép Trung Thu (midautumn-carp): Rước đèn ông sao & vượt Vũ Môn dưới trăng rằm */
+body[data-ag-theme="midautumn-carp"] .ag-bubble-sticker,
+body[data-ag-theme="midautumn-carp"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="midautumn-carp"] .ag-card-sticker {
+  animation: agIdleCarp 2.8s ease-in-out infinite !important;
+}
+@keyframes agIdleCarp {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-7px) rotate(3deg); }
+}
+body[data-ag-theme="midautumn-carp"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="midautumn-carp"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="midautumn-carp"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.55)) drop-shadow(0 0 14px rgba(251,191,36,0.85)) !important;
+}
+
+/* 20. Tiểu Thần Cupid (valentine-cupid): Vỗ cánh bắn tên tình yêu trên mây kẹo bông */
+body[data-ag-theme="valentine-cupid"] .ag-bubble-sticker,
+body[data-ag-theme="valentine-cupid"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="valentine-cupid"] .ag-card-sticker {
+  animation: agIdleCupid 2.6s ease-in-out infinite !important;
+}
+@keyframes agIdleCupid {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-8px) rotate(3deg); }
+}
+body[data-ag-theme="valentine-cupid"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="valentine-cupid"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="valentine-cupid"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 14px rgba(244,63,94,0.8)) !important;
+}
+
+/* 21. Corgi Mùa Hè (summer-corgi): Uống dừa phao vịt & lướt ván sóng biển nhiệt đới */
+body[data-ag-theme="summer-corgi"] .ag-bubble-sticker,
+body[data-ag-theme="summer-corgi"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="summer-corgi"] .ag-card-sticker {
+  animation: agIdleCorgi 2.4s ease-in-out infinite !important;
+}
+@keyframes agIdleCorgi {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-5px) rotate(2deg); }
+}
+body[data-ag-theme="summer-corgi"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="summer-corgi"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="summer-corgi"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 14px rgba(6,182,212,0.85)) !important;
+}
+
+/* 22. Capybara Suối Nước Nóng (onsen-capybara): Trôi bồng bềnh suối nước nóng & quýt yuzu */
+body[data-ag-theme="onsen-capybara"] .ag-bubble-sticker,
+body[data-ag-theme="onsen-capybara"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="onsen-capybara"] .ag-card-sticker {
+  animation: agIdleCapy 3.4s ease-in-out infinite !important;
+}
+@keyframes agIdleCapy {
+  0%, 100% { transform: translateY(0) rotate(-1.5deg); }
+  50% { transform: translateY(-5px) rotate(1.5deg); }
+}
+body[data-ag-theme="onsen-capybara"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="onsen-capybara"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="onsen-capybara"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 14px rgba(251,146,60,0.8)) !important;
+}
+
+/* 23. Gấu Trúc Matcha (matcha-panda): Lăn tròn rừng trúc ôm ly trà sữa matcha */
+body[data-ag-theme="matcha-panda"] .ag-bubble-sticker,
+body[data-ag-theme="matcha-panda"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="matcha-panda"] .ag-card-sticker {
+  animation: agIdlePanda 2.8s ease-in-out infinite !important;
+}
+@keyframes agIdlePanda {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-5px) rotate(2.5deg); }
+}
+body[data-ag-theme="matcha-panda"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="matcha-panda"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="matcha-panda"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 14px rgba(132,204,22,0.8)) !important;
+}
+
+/* 24. Chim Lạc Cà Phê Việt Nam (saigon-coffee): Chim Lạc vàng & đỏ nhạt uống cà phê phin, hút thuốc lào */
+body[data-ag-theme="saigon-coffee"] .ag-bubble-sticker,
+body[data-ag-theme="saigon-coffee"] .ag-input-sticker,
+.ag-theme-card[data-theme-id="saigon-coffee"] .ag-card-sticker {
+  animation: agIdleSaigon 3.0s ease-in-out infinite !important;
+}
+@keyframes agIdleSaigon {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  50% { transform: translateY(-5px) scale(0.98, 1.03); }
+}
+body[data-ag-theme="saigon-coffee"] .ag-custom-user-bubble:hover > .ag-bubble-sticker-action,
+body[data-ag-theme="saigon-coffee"] .ag-custom-input-wrapper:hover > .ag-input-sticker-action,
+.ag-theme-card[data-theme-id="saigon-coffee"]:hover .ag-card-sticker-action {
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)) drop-shadow(0 0 14px rgba(251,113,133,0.72)) drop-shadow(0 0 8px rgba(245,158,11,0.75)) !important;
+}
+
+/* ========================================================
+   TYPING REACTION: per-mascot keystroke particles + thinking bubble
+   (3 states: typing / typing-fast / pause)
+   ======================================================== */
+body.ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker {
+  animation: agTypeBob var(--ag-type-speed, 0.9s) ease-in-out infinite !important;
+  transform-origin: 50% 90% !important;
+}
+@keyframes agTypeBob {
+  0%, 100% { transform: translate(0, 0) rotate(-3deg) scale(1); }
+  50% { transform: translate(-3px, -5px) rotate(4deg) scale(1.05); }
+}
+body[data-ag-theme].ag-theme-active .ag-custom-input-wrapper.ag-typing.ag-typing-pause.ag-typing-pause > .ag-input-sticker {
+  animation: agTypePause 2.6s ease-in-out infinite !important;
+}
+@keyframes agTypePause {
+  0%, 100% { transform: translateY(0) rotate(-6deg); }
+  50% { transform: translateY(-2px) rotate(6deg); }
+}
+
+/* Per-theme fallback CSS motion while typing */
+body[data-ag-theme="jade-dragon"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyDragon calc(var(--ag-type-speed, 0.9s) * 2.2) ease-in-out infinite !important; }
+@keyframes agTyDragon { 0%,100% { transform: translate(0,0) rotate(-6deg); } 25% { transform: translate(-6px,-6px) rotate(4deg); } 50% { transform: translate(-12px,0) rotate(-4deg); } 75% { transform: translate(-6px,5px) rotate(5deg); } }
+
+body[data-ag-theme="fire-phoenix"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyPhoenix var(--ag-type-speed, 0.9s) ease-in-out infinite !important; }
+@keyframes agTyPhoenix { 0%,100% { transform: translateY(0) scale(1,1); filter: drop-shadow(0 0 4px rgba(236,72,153,0.5)); } 50% { transform: translateY(-9px) scale(1.14,0.9); filter: drop-shadow(0 0 12px rgba(251,146,60,0.95)); } }
+
+body[data-ag-theme="space-astronaut"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyAstro calc(var(--ag-type-speed, 0.9s) * 3) linear infinite !important; }
+@keyframes agTyAstro { 0% { transform: translate(0,0) rotate(0deg); } 25% { transform: translate(-5px,-8px) rotate(90deg); } 50% { transform: translate(-10px,-2px) rotate(180deg); } 75% { transform: translate(-5px,-8px) rotate(270deg); } 100% { transform: translate(0,0) rotate(360deg); } }
+
+body[data-ag-theme="wise-owl"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyOwl calc(var(--ag-type-speed, 0.9s) * 2) ease-in-out infinite !important; transform-origin: 50% 70% !important; }
+@keyframes agTyOwl { 0%,100% { transform: rotate(0deg); } 20% { transform: rotate(-22deg); } 45% { transform: rotate(-22deg); } 55% { transform: rotate(20deg); } 80% { transform: rotate(20deg); } }
+
+body[data-ag-theme="moon-witch"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyWitch var(--ag-type-speed, 0.9s) ease-in-out infinite !important; transform-origin: 80% 90% !important; }
+@keyframes agTyWitch { 0%,100% { transform: rotate(-12deg) translateX(0); } 50% { transform: rotate(10deg) translateX(-8px); } }
+
+body[data-ag-theme="fox-chibi"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyFox calc(var(--ag-type-speed, 0.9s) * 0.55) ease-in-out infinite alternate !important; transform-origin: 80% 90% !important; }
+@keyframes agTyFox { 0% { transform: rotate(-14deg) translateX(2px); } 100% { transform: rotate(14deg) translateX(-4px); } }
+
+body[data-ag-theme="sakura-bunny"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyBunny calc(var(--ag-type-speed, 0.9s) * 0.7) cubic-bezier(0.3, 0, 0.4, 1) infinite !important; }
+@keyframes agTyBunny { 0%,100% { transform: translateY(0) scale(1.08,0.9); } 40% { transform: translateY(-13px) scale(0.94,1.1); } 70% { transform: translateY(-2px) scale(1.04,0.96); } }
+
+body[data-ag-theme="ocean-shark"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyShark calc(var(--ag-type-speed, 0.9s) * 2.4) ease-in-out infinite !important; }
+@keyframes agTyShark { 0% { transform: translate(0,0) rotate(0deg); } 25% { transform: translate(-16px,3px) rotate(-12deg); } 50% { transform: translate(-30px,0) rotate(0deg) scaleX(-1); } 75% { transform: translate(-16px,3px) rotate(12deg) scaleX(-1); } 100% { transform: translate(0,0) rotate(0deg); } }
+
+body[data-ag-theme="gangster-pawn"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyPawn calc(var(--ag-type-speed, 0.9s) * 1.3) ease-in-out infinite !important; transform-origin: 50% 100% !important; }
+@keyframes agTyPawn { 0%,100% { transform: translateY(0) rotate(-3deg); } 35% { transform: translateY(5px) rotate(5deg); } 60% { transform: translateY(0) rotate(-3deg); } }
+
+body[data-ag-theme="ice-penguin"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyPenguin calc(var(--ag-type-speed, 0.9s) * 0.6) ease-in-out infinite alternate !important; transform-origin: 50% 100% !important; }
+@keyframes agTyPenguin { 0% { transform: rotate(-12deg) translateX(-2px); } 100% { transform: rotate(12deg) translateX(2px); } }
+
+body[data-ag-theme="ai-robot"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyRobot calc(var(--ag-type-speed, 0.9s) * 0.25) steps(2) infinite !important; }
+@keyframes agTyRobot { 0% { transform: translate(-1.5px,0); filter: drop-shadow(0 0 5px rgba(56,189,248,0.9)); } 100% { transform: translate(1.5px,-1px); filter: drop-shadow(0 0 2px rgba(56,189,248,0.4)); } }
+
+body[data-ag-theme="black-cat"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyBlackCat calc(var(--ag-type-speed, 0.9s) * 1.4) ease-in-out infinite !important; transform-origin: 50% 100% !important; }
+@keyframes agTyBlackCat { 0%,55%,100% { transform: translate(0,0) rotate(0deg) scale(1); } 65% { transform: translate(-3px,3px) rotate(-8deg) scale(1.08,0.88); } 78% { transform: translate(-14px,-6px) rotate(-18deg) scale(1.06); } 90% { transform: translate(-4px,2px) rotate(-4deg); } }
+
+body[data-ag-theme="noel-snowman"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTySnowman calc(var(--ag-type-speed, 0.9s) * 1.1) ease-in-out infinite !important; transform-origin: 50% 100% !important; }
+@keyframes agTySnowman { 0%,100% { transform: rotate(-9deg); } 50% { transform: rotate(9deg) translateY(-3px); } }
+
+body[data-ag-theme="tet-lion"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyLion calc(var(--ag-type-speed, 0.9s) * 0.8) ease-in-out infinite !important; transform-origin: 50% 90% !important; }
+@keyframes agTyLion { 0% { transform: translateX(0) rotate(-12deg); } 25% { transform: translateX(-6px) rotate(0deg) scale(1.1); } 50% { transform: translateX(0) rotate(12deg); } 75% { transform: translateX(-6px) rotate(0deg) scale(1.1); } 100% { transform: translateX(0) rotate(-12deg); } }
+
+body[data-ag-theme="code-cat"].ag-theme-active .ag-custom-input-wrapper.ag-typing > .ag-input-sticker { animation: agTyCodeCat calc(var(--ag-type-speed, 0.9s) * 0.35) ease-in-out infinite alternate !important; transform-origin: 50% 100% !important; }
+@keyframes agTyCodeCat { 0% { transform: translateY(0) rotate(0deg); } 100% { transform: translateY(-3px) rotate(-2deg); } }
+
+/* Themes with a dedicated typing/thinking/done/pet SVG: the SVG animates itself, so disable outer CSS bounce */
+body.ag-theme-active .ag-custom-input-wrapper.ag-typing:not(.ag-typing-pause).ag-has-typing-svg > .ag-input-sticker,
+body.ag-theme-active .ag-custom-input-wrapper.ag-has-ai-svg > .ag-input-sticker,
+body.ag-theme-active .ag-custom-input-wrapper.ag-petting > .ag-input-sticker:not(.ag-pet-hop) {
+  animation: none !important;
+}
+
+body.ag-theme-active .ag-custom-input-wrapper.ag-ai-thinking > .ag-input-sticker {
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 10px var(--ag-theme-accent, #38bdf8)) !important;
+}
+body.ag-theme-active .ag-custom-input-wrapper.ag-ai-done > .ag-input-sticker {
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 14px var(--ag-theme-accent, #facc15)) !important;
+}
+
+.ag-ai-badge {
+  position: absolute !important;
+  top: -66px !important;
+  right: 84px !important;
+  padding: 3px 10px !important;
+  border-radius: 12px 12px 3px 12px !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  line-height: 1.35 !important;
+  white-space: nowrap !important;
+  pointer-events: none !important;
+  z-index: 64 !important;
+  background: var(--ag-theme-bubble-bg, rgba(24, 24, 32, 0.94)) !important;
+  border: 1px solid var(--ag-theme-bubble-border, rgba(255, 255, 255, 0.35)) !important;
+  color: var(--ag-theme-bubble-text, #f8fafc) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+  animation: agAiBadgePop 0.26s cubic-bezier(0.22, 1, 0.36, 1) forwards !important;
+}
+.ag-ai-badge.is-done {
+  border-color: var(--ag-theme-accent, #facc15) !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.38), 0 0 10px var(--ag-theme-bubble-border, rgba(250, 204, 21, 0.5)) !important;
+}
+@keyframes agAiBadgePop {
+  0% { opacity: 0; transform: translateY(6px) scale(0.85); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.ag-type-p {
+  position: absolute !important;
+  top: -28px !important;
+  right: 42px !important;
+  pointer-events: none !important;
+  user-select: none !important;
+  z-index: 60 !important;
+  font-size: 13px !important;
+  line-height: 1 !important;
+  background: transparent !important;
+  white-space: nowrap !important;
+  animation: agTypeFloat 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+.ag-type-p.mono {
+  font-family: Consolas, 'Courier New', monospace !important;
+  font-weight: 700 !important;
+  color: var(--ag-theme-accent, #22c55e) !important;
+  text-shadow: 0 0 6px var(--ag-theme-accent, #22c55e) !important;
+}
+@keyframes agTypeFloat {
+  0% { transform: translate(0, 0) scale(0.5) rotate(0deg); opacity: 1; }
+  70% { opacity: 0.9; }
+  100% { transform: translate(var(--tx, -20px), var(--ty, -34px)) scale(1.1) rotate(var(--tr, 20deg)); opacity: 0; }
+}
+.ag-think-bubble {
+  position: absolute !important;
+  top: -68px !important;
+  right: 80px !important;
+  padding: 3px 9px !important;
+  border-radius: 12px 12px 12px 3px !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  white-space: nowrap !important;
+  pointer-events: none !important;
+  z-index: 62 !important;
+  background: var(--ag-theme-bubble-bg, rgba(48, 22, 20, 0.95)) !important;
+  border: 1px solid var(--ag-theme-bubble-border, rgba(225, 105, 65, 0.65)) !important;
+  color: var(--ag-theme-bubble-text, #fff5eb) !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35) !important;
+  animation: agThinkPop 2.2s ease-in-out infinite !important;
+}
+.ag-think-bubble.mono { font-family: Consolas, 'Courier New', monospace !important; }
+@keyframes agThinkPop {
+  0% { transform: translateY(6px) scale(0.6); opacity: 0; }
+  15% { transform: translateY(0) scale(1.05); opacity: 1; }
+  25%, 85% { transform: translateY(-2px) scale(1); opacity: 1; }
+  100% { transform: translateY(-6px) scale(0.95); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ag-type-p, .ag-think-bubble { display: none !important; }
+}
+
+/* Interactive Hover Burst Particles */
+.ag-burst-p {
+  position: absolute !important;
+  top: -18px !important;
+  right: 26px !important;
+  pointer-events: none !important;
+  user-select: none !important;
+  z-index: 60 !important;
+  font-size: 14px !important;
+  line-height: 1 !important;
+  background: transparent !important;
+  animation: agBurstOut 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+@keyframes agBurstOut {
+  0% { transform: translate(0, 0) scale(0.4) rotate(0deg); opacity: 1; }
+  70% { opacity: 0.95; }
+  100% { transform: translate(var(--bx, 0px), var(--by, -40px)) scale(1.15) rotate(var(--br, 45deg)); opacity: 0; }
+}
+
+/* ========================================================
+   PER-THEME BESPOKE CHAT BUBBLE SKINS (ALL 24 THEMES)
+   (Each theme transforms the entire bubble's material & border!)
+   ======================================================== */
+
+/* Pixel Knight (8-bit RPG Dialogue Box — user-approved benchmark!) */
+body[data-ag-theme="pixel-knight"] .ag-custom-user-bubble {
+  border-radius: 4px !important;
+  border-width: 2px !important;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+}
+
+/* Noel Snowman: Festive Winter Velvet + Frost Glow */
+body[data-ag-theme="noel-snowman"] .ag-custom-user-bubble {
+  background: linear-gradient(155deg, rgba(48, 16, 22, 0.95) 0%, rgba(16, 36, 26, 0.94) 100%) !important;
+  border: 1.5px solid rgba(254, 240, 138, 0.48) !important;
+  border-radius: 16px 16px 4px 16px !important;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.42), inset 0 1px 10px rgba(240, 249, 255, 0.14) !important;
+}
+
+/* Code Cat: Authentic Dark IDE / Terminal Window Card */
+body[data-ag-theme="code-cat"] .ag-custom-user-bubble {
+  background: linear-gradient(180deg, rgba(30, 38, 48, 0.96) 0px, rgba(30, 38, 48, 0.96) 22px, rgba(13, 17, 23, 0.95) 22px, rgba(13, 17, 23, 0.96) 100%) !important;
+  border: 1px solid rgba(56, 189, 248, 0.42) !important;
+  border-radius: 10px 10px 3px 10px !important;
+  padding-top: 28px !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5), inset 0 22px 0 rgba(255, 255, 255, 0.03) !important;
+}
+
+/* Wise Owl: Authentic Aged Ancient Scroll Parchment */
+body[data-ag-theme="wise-owl"] .ag-custom-user-bubble {
+  border-radius: 8px !important;
+  border: 1.5px solid rgba(180, 120, 50, 0.78) !important;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.36), inset 0 0 0 3px rgba(180, 120, 50, 0.2), inset 0 0 18px rgba(180, 120, 50, 0.14) !important;
+}
+
+/* Saigon Coffee: Vietnamese Lacquerware (Sơn Mài) + Gold Double Frame */
+body[data-ag-theme="saigon-coffee"] .ag-custom-user-bubble {
+  background: linear-gradient(145deg, rgba(52, 22, 16, 0.96) 0%, rgba(28, 13, 11, 0.96) 100%) !important;
+  border: 1.5px solid rgba(245, 158, 11, 0.62) !important;
+  border-radius: 14px 16px 4px 14px !important;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.45), inset 0 0 0 3px rgba(251, 191, 36, 0.14) !important;
+}
+
+/* Tet Lion: Imperial Red-Gold Couplet Frame (Câu Đối Tết) */
+body[data-ag-theme="tet-lion"] .ag-custom-user-bubble {
+  background: linear-gradient(150deg, rgba(84, 12, 16, 0.95) 0%, rgba(44, 7, 10, 0.96) 100%) !important;
+  border: 1.5px solid rgba(250, 204, 21, 0.72) !important;
+  border-radius: 12px 12px 4px 12px !important;
+  box-shadow: 0 6px 22px rgba(127, 29, 29, 0.45), inset 0 0 0 3px rgba(250, 204, 21, 0.18) !important;
+}
+
+/* Matcha Panda: Velvety Matcha Cream */
+body[data-ag-theme="matcha-panda"] .ag-custom-user-bubble {
+  background: linear-gradient(160deg, rgba(24, 48, 20, 0.95) 0%, rgba(14, 30, 13, 0.96) 100%) !important;
+  border: 1.5px solid rgba(163, 230, 53, 0.58) !important;
+  border-radius: 16px 18px 4px 16px !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4), inset 0 2px 8px rgba(236, 252, 203, 0.12) !important;
+}
+
+/* Onsen Capybara: Warm Hinoki Cedar Wood Slats + Lantern Glow */
+body[data-ag-theme="onsen-capybara"] .ag-custom-user-bubble {
+  background: repeating-linear-gradient(0deg, rgba(254, 215, 170, 0.03) 0px, rgba(254, 215, 170, 0.03) 1px, transparent 1px, transparent 9px), linear-gradient(155deg, rgba(54, 33, 20, 0.95) 0%, rgba(32, 20, 13, 0.96) 100%) !important;
+  border: 1.5px solid rgba(251, 146, 60, 0.55) !important;
+  border-radius: 14px 14px 4px 14px !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.42), inset 0 0 16px rgba(251, 146, 60, 0.12) !important;
+}
+
+/* Jade Dragon: Carved Imperial Jade Tablet */
+body[data-ag-theme="jade-dragon"] .ag-custom-user-bubble {
+  background: linear-gradient(150deg, rgba(10, 48, 36, 0.95) 0%, rgba(6, 28, 22, 0.96) 100%) !important;
+  border: 1.5px solid rgba(52, 211, 153, 0.62) !important;
+  border-radius: 14px 16px 4px 14px !important;
+  box-shadow: 0 6px 22px rgba(6, 78, 59, 0.45), inset 0 0 0 3px rgba(167, 243, 208, 0.12) !important;
+}
+
+/* Fire Phoenix: Blazing Obsidian-Ember Plate */
+body[data-ag-theme="fire-phoenix"] .ag-custom-user-bubble {
+  background: linear-gradient(155deg, rgba(56, 16, 42, 0.95) 0%, rgba(34, 10, 22, 0.96) 100%) !important;
+  border: 1.5px solid rgba(244, 114, 182, 0.58) !important;
+  border-radius: 16px 16px 4px 16px !important;
+  box-shadow: 0 6px 22px rgba(190, 24, 93, 0.35), inset 0 -10px 18px rgba(251, 146, 60, 0.14) !important;
+}
+
+/* Space Astronaut: Starship Cockpit HUD Visor */
+body[data-ag-theme="space-astronaut"] .ag-custom-user-bubble {
+  background: linear-gradient(155deg, rgba(15, 28, 58, 0.95) 0%, rgba(8, 14, 32, 0.96) 100%) !important;
+  border: 1.5px solid rgba(56, 189, 248, 0.58) !important;
+  border-radius: 14px 18px 4px 14px !important;
+  box-shadow: 0 6px 24px rgba(14, 165, 233, 0.25), inset 0 1px 12px rgba(56, 189, 248, 0.16) !important;
+}
+
+/* Moon Witch: Velvet Grimoire Spellbook Frame */
+body[data-ag-theme="moon-witch"] .ag-custom-user-bubble {
+  background: linear-gradient(155deg, rgba(44, 20, 68, 0.95) 0%, rgba(22, 11, 38, 0.96) 100%) !important;
+  border: 1.5px solid rgba(192, 132, 252, 0.62) !important;
+  border-radius: 16px 16px 4px 16px !important;
+  box-shadow: 0 6px 22px rgba(88, 28, 135, 0.42), inset 0 0 0 3px rgba(233, 213, 255, 0.12) !important;
+}
+
+/* Fox Chibi: Autumn Kitsune Shrine Plaque */
+body[data-ag-theme="fox-chibi"] .ag-custom-user-bubble {
+  background: linear-gradient(155deg, rgba(58, 24, 18, 0.95) 0%, rgba(32, 13, 12, 0.96) 100%) !important;
+  border: 1.5px solid rgba(251, 146, 60, 0.6) !important;
+  border-radius: 14px 16px 4px 14px !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.42), inset 0 0 0 2px rgba(254, 215, 170, 0.1) !important;
+}
+
+/* Sakura Bunny: Soft Twilight Blossom Silk */
+body[data-ag-theme="sakura-bunny"] .ag-custom-user-bubble {
+  background: linear-gradient(155deg, rgba(60, 20, 38, 0.94) 0%, rgba(34, 12, 24, 0.96) 100%) !important;
+  border: 1.5px solid rgba(253, 164, 175, 0.65) !important;
+  border-radius: 20px 20px 6px 20px !important;
+  box-shadow: 0 6px 22px rgba(190, 18, 60, 0.28), inset 0 1px 12px rgba(255, 228, 230, 0.14) !important;
+}
+
+/* Ocean Shark: Deep-Sea Aquarium Glass */
+body[data-ag-theme="ocean-shark"] .ag-custom-user-bubble {
+  background: linear-gradient(160deg, rgba(8, 44, 64, 0.94) 0%, rgba(4, 24, 38, 0.96) 100%) !important;
+  border: 1.5px solid rgba(34, 211, 238, 0.58) !important;
+  border-radius: 16px 16px 6px 16px !important;
+  box-shadow: 0 6px 22px rgba(6, 182, 212, 0.24), inset 0 2px 12px rgba(165, 243, 252, 0.12) !important;
+}
+
+/* Gangster Pawn: Art Deco Monochrome Noir */
+body[data-ag-theme="gangster-pawn"] .ag-custom-user-bubble {
+  background: linear-gradient(155deg, rgba(28, 28, 32, 0.96) 0%, rgba(12, 12, 14, 0.97) 100%) !important;
+  border: 1.5px solid rgba(229, 231, 235, 0.52) !important;
+  border-radius: 6px 10px 2px 6px !important;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.55), inset 0 0 0 3px rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Ice Penguin: Frosted Arctic Ice Block */
+body[data-ag-theme="ice-penguin"] .ag-custom-user-bubble {
+  background: linear-gradient(155deg, rgba(14, 36, 68, 0.94) 0%, rgba(8, 22, 44, 0.96) 100%) !important;
+  border: 1.5px solid rgba(186, 230, 253, 0.65) !important;
+  border-radius: 14px 16px 4px 14px !important;
+  box-shadow: 0 6px 22px rgba(56, 189, 248, 0.24), inset 0 2px 14px rgba(224, 242, 254, 0.16) !important;
+}
+
+/* AI Robot: Titanium Hologram Terminal Panel */
+body[data-ag-theme="ai-robot"] .ag-custom-user-bubble {
+  background: repeating-linear-gradient(135deg, rgba(56, 189, 248, 0.025) 0px, rgba(56, 189, 248, 0.025) 2px, transparent 2px, transparent 12px), linear-gradient(155deg, rgba(24, 28, 36, 0.95) 0%, rgba(14, 16, 22, 0.96) 100%) !important;
+  border: 1px solid rgba(56, 189, 248, 0.52) !important;
+  border-radius: 10px 14px 2px 10px !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(186, 230, 253, 0.14) !important;
+}
+
+/* Black Cat: Midnight Rooftop + Moonlight Rim */
+body[data-ag-theme="black-cat"] .ag-custom-user-bubble {
+  background: linear-gradient(160deg, rgba(32, 28, 24, 0.96) 0%, rgba(16, 14, 13, 0.97) 100%) !important;
+  border: 1.5px solid rgba(245, 192, 96, 0.52) !important;
+  border-radius: 16px 16px 4px 16px !important;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.52), inset 0 2px 10px rgba(245, 192, 96, 0.1) !important;
+}
+
+/* Cloud Whale: Pastel Sunset Dream Cloud */
+body[data-ag-theme="cloud-whale"] .ag-custom-user-bubble {
+  background: linear-gradient(145deg, rgba(56, 30, 78, 0.94) 0%, rgba(76, 32, 58, 0.94) 100%) !important;
+  border: 1.5px solid rgba(251, 207, 232, 0.6) !important;
+  border-radius: 22px 22px 6px 22px !important;
+  box-shadow: 0 6px 24px rgba(244, 114, 182, 0.26), inset 0 2px 12px rgba(254, 240, 138, 0.12) !important;
+}
+
+/* Halloween Pumpkin: Haunted Spooky Manor */
+body[data-ag-theme="halloween-pumpkin"] .ag-custom-user-bubble {
+  background: linear-gradient(155deg, rgba(42, 16, 62, 0.96) 0%, rgba(22, 10, 32, 0.97) 100%) !important;
+  border: 1.5px solid rgba(249, 115, 22, 0.65) !important;
+  border-radius: 14px 16px 4px 14px !important;
+  box-shadow: 0 6px 22px rgba(147, 51, 234, 0.32), inset 0 0 14px rgba(249, 115, 22, 0.12) !important;
+}
+
+/* Mid-Autumn Carp: Moonlit Festival Lantern Frame */
+body[data-ag-theme="midautumn-carp"] .ag-custom-user-bubble {
+  background: linear-gradient(150deg, rgba(54, 22, 18, 0.95) 0%, rgba(28, 14, 34, 0.96) 100%) !important;
+  border: 1.5px solid rgba(250, 204, 21, 0.65) !important;
+  border-radius: 14px 16px 4px 14px !important;
+  box-shadow: 0 6px 22px rgba(245, 158, 11, 0.25), inset 0 0 0 3px rgba(254, 240, 138, 0.14) !important;
+}
+
+/* Valentine Cupid: Romantic Velvet Love Letter */
+body[data-ag-theme="valentine-cupid"] .ag-custom-user-bubble {
+  background: linear-gradient(150deg, rgba(66, 18, 38, 0.95) 0%, rgba(40, 12, 26, 0.96) 100%) !important;
+  border: 1.5px solid rgba(251, 113, 133, 0.68) !important;
+  border-radius: 20px 20px 6px 20px !important;
+  box-shadow: 0 6px 22px rgba(244, 63, 94, 0.28), inset 0 0 0 3px rgba(254, 205, 211, 0.14) !important;
+}
+
+/* Summer Corgi: Tropical Lagoon Wave Card */
+body[data-ag-theme="summer-corgi"] .ag-custom-user-bubble {
+  background: linear-gradient(155deg, rgba(10, 56, 70, 0.94) 0%, rgba(6, 36, 48, 0.96) 100%) !important;
+  border: 1.5px solid rgba(34, 211, 238, 0.62) !important;
+  border-radius: 16px 18px 6px 16px !important;
+  box-shadow: 0 6px 22px rgba(6, 182, 212, 0.26), inset 0 2px 10px rgba(254, 240, 138, 0.1) !important;
+}
+
+@keyframes agTwinkle {
+  0%, 100% { opacity: 0.15; transform: scale(0.6) rotate(0deg); }
+  50% { opacity: var(--o, 1); transform: scale(1.2) rotate(20deg); }
+}

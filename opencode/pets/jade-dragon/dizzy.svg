@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="kjadrdizz_jdThBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="60%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="kjadrdizz_jdThBelly" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <linearGradient id="kjadrdizz_jdThGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <radialGradient id="kjadrdizz_jdThPearl" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </radialGradient>
+    <radialGradient id="kjadrdizz_jdThAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .kjadrdizz_jdThFloat { animation: jdThFloatAnim 3s ease-in-out infinite; }
+      .kjadrdizz_jdThWingL { transform-origin: 28px 74px; animation: jdThWingLAnim 2.4s ease-in-out infinite alternate; }
+      .kjadrdizz_jdThWingR { transform-origin: 92px 74px; animation: jdThWingRAnim 2.4s ease-in-out infinite alternate; }
+      .kjadrdizz_jdThTail { transform-origin: 84px 88px; animation: jdThTailAnim 2.8s ease-in-out infinite alternate; }
+      .kjadrdizz_jdThOrbSpin { transform-origin: 60px 93px; animation: jdThSpinAnim 2.6s linear infinite; }
+      .kjadrdizz_jdThOrbPulse { transform-origin: 60px 93px; animation: jdThPulseAnim 2.2s ease-in-out infinite alternate; }
+      .kjadrdizz_jdThCloudL { animation: jdThCloudLAnim 3.2s ease-in-out infinite alternate; }
+      .kjadrdizz_jdThCloudR { animation: jdThCloudRAnim 3.2s ease-in-out infinite alternate; }
+      .kjadrdizz_jdThQiSwirl { transform-origin: 60px 66px; animation: jdThQiAnim 3.5s linear infinite; }
+      .kjadrdizz_jdThDot1 { animation: jdThDotAnim 2.1s ease-in-out infinite; }
+      .kjadrdizz_jdThDot2 { animation: jdThDotAnim 2.1s ease-in-out 0.35s infinite; }
+      .kjadrdizz_jdThDot3 { animation: jdThDotAnim 2.1s ease-in-out 0.7s infinite; }
+
+      @keyframes jdThFloatAnim { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes jdThWingLAnim { 0% { transform: rotate(-4deg); } 100% { transform: rotate(6deg); } }
+      @keyframes jdThWingRAnim { 0% { transform: rotate(4deg); } 100% { transform: rotate(-6deg); } }
+      @keyframes jdThTailAnim { 0% { transform: rotate(-5deg); } 100% { transform: rotate(6deg); } }
+      @keyframes jdThSpinAnim { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      @keyframes jdThPulseAnim { 0% { transform: scale(0.94); opacity: 0.9; } 100% { transform: scale(1.08); opacity: 1; } }
+      @keyframes jdThCloudLAnim { 0% { transform: translate(0px, 0px); opacity: 0.7; } 100% { transform: translate(-4px, -4px); opacity: 0.95; } }
+      @keyframes jdThCloudRAnim { 0% { transform: translate(0px, 0px); opacity: 0.7; } 100% { transform: translate(4px, -4px); opacity: 0.95; } }
+      @keyframes jdThQiAnim { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      @keyframes jdThDotAnim { 0%, 100% { opacity: 0.35; transform: translateY(0px); } 50% { opacity: 1; transform: translateY(-3px); } }
+          .kjadrdizz-wrap { transform-origin: 60px 104px; animation: kjadrdizzwrap 2.2s ease-in-out infinite ; }
+      @keyframes kjadrdizzwrap { 0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)} }      .kjadrdizz-float { transform-origin: 60px 30px; animation: kjadrdizzfloat 2.4s ease-in-out infinite ; }
+      @keyframes kjadrdizzfloat { 0%,100%{transform:translateY(0) scale(0.9);opacity:0.6}50%{transform:translateY(-7px) scale(1.15);opacity:1} }      .kjadrdizz-pulse { transform-origin: 60px 60px; animation: kjadrdizzpulse 1.6s ease-in-out infinite ; }
+      @keyframes kjadrdizzpulse { 0%,100%{transform:scale(0.9);opacity:0.7}50%{transform:scale(1.14);opacity:1} }      .kjadrdizz-shake { transform-origin: 60px 60px; animation: kjadrdizzshake 0.28s linear infinite ; }
+      @keyframes kjadrdizzshake { 0%,100%{transform:translateX(0)}25%{transform:translateX(-1.6px)}75%{transform:translateX(1.6px)} }      .kjadrdizz-spin { transform-origin: 60px 30px; animation: kjadrdizzspin 1.8s linear infinite ; }
+      @keyframes kjadrdizzspin { 0%{transform:rotate(0deg)}100%{transform:rotate(360deg)} }      .kjadrdizz-backspin { transform-origin: 60px 30px; animation: kjadrdizzbackspin 2.1s linear infinite reverse ; }
+      @keyframes kjadrdizzbackspin { 0%{transform:rotate(0deg)}100%{transform:rotate(360deg)} }      .kjadrdizz-fall { transform-origin: 60px 20px; animation: kjadrdizzfall 2.2s ease-in-out infinite ; }
+      @keyframes kjadrdizzfall { 0%{opacity:0;transform:translateY(-8px) rotate(0deg)}30%,70%{opacity:1;transform:translateY(2px) rotate(20deg)}100%{opacity:0;transform:translateY(12px) rotate(50deg)} }
+    </style>
+  <ellipse cx="60" cy="110" rx="28" ry="4.5" fill="#020617" opacity="0.34"/>
+  </defs>
+<g class="kjadrdizz-wrap">
+
+
+  <!-- Swirling Jade Qi Aura -->
+  <circle cx="60" cy="64" r="46" fill="url(#kjadrdizz_jdThAura)"/>
+  <g class="kjadrdizz_jdThQiSwirl" opacity="0.65">
+    <path d="M 18 66 A 42 42 0 0 1 56 24" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 8"/>
+    <path d="M 102 66 A 42 42 0 0 1 64 108" fill="none" stroke="#fef08a" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 9"/>
+  </g>
+
+  <!-- Floating Jade Clouds -->
+  <g class="kjadrdizz_jdThCloudL">
+    <path d="M 10 98 Q 10 91 18 91 Q 21 86 28 88 Q 35 88 35 95 Q 35 100 28 100 L 14 100 Q 10 100 10 98 Z" fill="#a7f3d0" stroke="#10b981" stroke-width="1.2"/>
+  </g>
+  <g class="kjadrdizz_jdThCloudR">
+    <path d="M 86 98 Q 86 91 93 91 Q 96 86 103 88 Q 110 88 110 95 Q 110 100 103 100 L 90 100 Q 86 100 86 98 Z" fill="#a7f3d0" stroke="#10b981" stroke-width="1.2"/>
+  </g>
+
+  <g class="kjadrdizz_jdThFloat">
+    <!-- Tail -->
+    <g class="kjadrdizz_jdThTail">
+      <path d="M 84 86 Q 106 82 104 64 Q 102 53 93 57 Q 98 66 89 74" fill="none" stroke="url(#kjadrdizz_jdThBody)" stroke-width="7.5" stroke-linecap="round"/>
+      <path d="M 93 55 C 97 46, 110 48, 106 59 C 112 57, 110 66, 100 63 Z" fill="url(#kjadrdizz_jdThGold)"/>
+    </g>
+
+    <!-- Wings -->
+    <g class="kjadrdizz_jdThWingL">
+      <path d="M 28 68 C 9 56, 7 74, 17 82 C 13 86, 21 89, 30 84 Z" fill="#059669" stroke="#6ee7b7" stroke-width="1.5"/>
+      <path d="M 26 71 C 15 63, 14 75, 21 80" fill="none" stroke="#a7f3d0" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+    <g class="kjadrdizz_jdThWingR">
+      <path d="M 92 68 C 111 56, 113 74, 103 82 C 107 86, 99 89, 90 84 Z" fill="#059669" stroke="#6ee7b7" stroke-width="1.5"/>
+      <path d="M 94 71 C 105 63, 106 75, 99 80" fill="none" stroke="#a7f3d0" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Meditating Body -->
+    <ellipse cx="60" cy="84" rx="23" ry="17" fill="url(#kjadrdizz_jdThBody)" stroke="#065f46" stroke-width="1.5"/>
+    <ellipse cx="60" cy="86" rx="15" ry="13" fill="url(#kjadrdizz_jdThBelly)"/>
+    <path d="M 48 82 Q 60 86 72 82" fill="none" stroke="#6ee7b7" stroke-width="1.5"/>
+    <path d="M 50 89 Q 60 93 70 89" fill="none" stroke="#6ee7b7" stroke-width="1.5"/>
+
+    <!-- Horns -->
+    <path d="M 43 34 C 38 18, 26 12, 20 16 C 24 22, 32 24, 36 36 Z" fill="url(#kjadrdizz_jdThGold)" stroke="#b45309" stroke-width="1"/>
+    <path d="M 33 23 C 32 14, 26 10, 24 12 C 26 16, 28 20, 30 25 Z" fill="url(#kjadrdizz_jdThGold)"/>
+    <path d="M 77 34 C 82 18, 94 12, 100 16 C 96 22, 88 24, 84 36 Z" fill="url(#kjadrdizz_jdThGold)" stroke="#b45309" stroke-width="1"/>
+    <path d="M 87 23 C 88 14, 94 10, 96 12 C 94 16, 92 20, 90 25 Z" fill="url(#kjadrdizz_jdThGold)"/>
+
+    <!-- Ears -->
+    <path d="M 28 46 C 12 38, 10 54, 26 60 Z" fill="url(#kjadrdizz_jdThBody)" stroke="#065f46" stroke-width="1.5"/>
+    <path d="M 26 49 C 16 44, 16 53, 25 56 Z" fill="#fde68a"/>
+    <path d="M 92 46 C 108 38, 110 54, 94 60 Z" fill="url(#kjadrdizz_jdThBody)" stroke="#065f46" stroke-width="1.5"/>
+    <path d="M 94 49 C 104 44, 104 53, 95 56 Z" fill="#fde68a"/>
+
+    <!-- Head -->
+    <path d="M 28 55 C 28 34, 42 26, 60 26 C 78 26, 92 34, 92 55 C 95 71, 82 80, 60 80 C 38 80, 25 71, 28 55 Z" fill="url(#kjadrdizz_jdThBody)" stroke="#064e3b" stroke-width="1.8"/>
+    <polygon points="60,21 55,29 65,29" fill="url(#kjadrdizz_jdThGold)" stroke="#b45309" stroke-width="0.8"/>
+    <polygon points="60,29 56,35 64,35" fill="url(#kjadrdizz_jdThGold)"/>
+    <polygon points="60,35 64,41 60,47 56,41" fill="#fef08a" stroke="#d97706" stroke-width="1"/>
+
+    <!-- Thoughtful Narrowed Eyes -->
+    <ellipse cx="44" cy="54" rx="7.2" ry="5.5" fill="#064e3b"/>
+    <ellipse cx="44" cy="54.8" rx="5.8" ry="4.2" fill="#fbbf24"/>
+    <ellipse cx="44" cy="55" rx="3" ry="3.2" fill="#022c22"/>
+    <circle cx="42" cy="53.5" r="1.8" fill="#ffffff"/>
+    <path d="M 35 50 Q 44 49 52 51" fill="none" stroke="#064e3b" stroke-width="2.4" stroke-linecap="round"/>
+
+    <ellipse cx="76" cy="54" rx="7.2" ry="5.5" fill="#064e3b"/>
+    <ellipse cx="76" cy="54.8" rx="5.8" ry="4.2" fill="#fbbf24"/>
+    <ellipse cx="76" cy="55" rx="3" ry="3.2" fill="#022c22"/>
+    <circle cx="74" cy="53.5" r="1.8" fill="#ffffff"/>
+    <path d="M 68 51 Q 76 49 85 50" fill="none" stroke="#064e3b" stroke-width="2.4" stroke-linecap="round"/>
+
+    <!-- Focused Brows -->
+    <path d="M 37 45 Q 44 43 50 47" fill="none" stroke="#fef08a" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 83 45 Q 76 43 70 47" fill="none" stroke="#fef08a" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Blush -->
+    <ellipse cx="34" cy="62" rx="5.2" ry="3" fill="#fb7185" opacity="0.55"/>
+    <ellipse cx="86" cy="62" rx="5.2" ry="3" fill="#fb7185" opacity="0.55"/>
+
+    <!-- Snout va Calm Thoughtful Mouth -->
+    <ellipse cx="60" cy="61" rx="11" ry="7" fill="#6ee7b7" stroke="#047857" stroke-width="1.2"/>
+    <circle cx="56" cy="59" r="1.5" fill="#064e3b"/>
+    <circle cx="64" cy="59" r="1.5" fill="#064e3b"/>
+    <path d="M 56 64 Q 60 66 64 64" fill="none" stroke="#064e3b" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Whiskers -->
+    <path d="M 49 61 C 36 59, 24 65, 16 60" fill="none" stroke="url(#kjadrdizz_jdThGold)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 71 61 C 84 59, 96 65, 104 60" fill="none" stroke="url(#kjadrdizz_jdThGold)" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Meditating Paws Holding Qi Orb -->
+    <ellipse cx="43" cy="91" rx="7" ry="5.2" transform="rotate(-15 43 91)" fill="url(#kjadrdizz_jdThBody)" stroke="#064e3b" stroke-width="1.5"/>
+    <circle cx="46" cy="89" r="1.4" fill="#fef08a"/>
+    <circle cx="46" cy="93" r="1.4" fill="#fef08a"/>
+    <ellipse cx="77" cy="91" rx="7" ry="5.2" transform="rotate(15 77 91)" fill="url(#kjadrdizz_jdThBody)" stroke="#064e3b" stroke-width="1.5"/>
+    <circle cx="74" cy="89" r="1.4" fill="#fef08a"/>
+    <circle cx="74" cy="93" r="1.4" fill="#fef08a"/>
+
+    <!-- Spinning Glowing Jade Orb -->
+    <g class="kjadrdizz_jdThOrbPulse">
+      <circle cx="60" cy="93" r="14" fill="#6ee7b7" opacity="0.28"/>
+      <circle cx="60" cy="93" r="9.5" fill="url(#kjadrdizz_jdThPearl)" stroke="#ffffff" stroke-width="1.2"/>
+    </g>
+    <g class="kjadrdizz_jdThOrbSpin">
+      <ellipse cx="60" cy="93" rx="14.5" ry="4.5" fill="none" stroke="#fef08a" stroke-width="1.6" stroke-dasharray="14 8" stroke-linecap="round"/>
+      <circle cx="74.5" cy="93" r="2.2" fill="#fef08a"/>
+      <circle cx="45.5" cy="93" r="1.8" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <!-- Subtle Thinking Dots -->
+  <circle class="kjadrdizz_jdThDot1" cx="94" cy="22" r="2.2" fill="#fef08a"/>
+  <circle class="kjadrdizz_jdThDot2" cx="102" cy="18" r="2.7" fill="#6ee7b7"/>
+  <circle class="kjadrdizz_jdThDot3" cx="110" cy="14" r="3.2" fill="#fef08a"/>
+
+</g>
+<g class="kjadrdizz-spin"><path d="M 98 19.5 L 99.35 22.65 L 102.5 24 L 99.35 25.35 L 98 28.5 L 96.65 25.35 L 93.5 24 L 96.65 22.65 Z" fill="#facc15"/><path d="M 22 26.5 L 23.05 28.95 L 25.5 30 L 23.05 31.05 L 22 33.5 L 20.95 31.05 L 18.5 30 L 20.95 28.95 Z" fill="#bbf7d0"/></g>
+</svg>

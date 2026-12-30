@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="kspaslove_suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="kspaslove_visor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="kspaslove_trim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <style>
+      /* Xoa dau (Pet): Phi Hanh Gia lo lung mung ro, man kinh hien ^ ^ ma hong, 2 tay gio cao, jetpack xit sao */
+      .kspaslove_ast-float { transform-origin: 60px 64px; animation: astJoy 1.15s ease-in-out infinite; }
+      .kspaslove_ast-al { transform-origin: 42px 80px; animation: astArmL 0.55s ease-in-out infinite alternate; }
+      .kspaslove_ast-ar { transform-origin: 78px 80px; animation: astArmR 0.55s ease-in-out infinite alternate; }
+      .kspaslove_ast-jet { transform-origin: 60px 98px; animation: astJetFast 0.3s ease-in-out infinite alternate; }
+      .kspaslove_h1 { animation: hRise 1.5s ease-out infinite; }
+      .kspaslove_h2 { animation: hRise 1.5s ease-out 0.55s infinite; }
+
+      @keyframes astJoy {
+        0%, 100% { transform: translateY(0) rotate(-4deg); }
+        50% { transform: translateY(-7px) rotate(4deg); }
+      }
+      @keyframes astArmL { 0% { transform: rotate(-10deg); } 100% { transform: rotate(-38deg) translateY(-6px); } }
+      @keyframes astArmR { 0% { transform: rotate(10deg); } 100% { transform: rotate(38deg) translateY(-6px); } }
+      @keyframes astJetFast { 0% { transform: scaleY(0.8); } 100% { transform: scaleY(1.25); } }
+      @keyframes hRise {
+        0% { opacity: 0; transform: translateY(6px) scale(0.5); }
+        30% { opacity: 1; }
+        100% { opacity: 0; transform: translateY(-20px) scale(1.15); }
+      }
+          .kspaslove-wrap { transform-origin: 60px 104px; animation: kspaslovewrap 2.2s ease-in-out infinite ; }
+      @keyframes kspaslovewrap { 0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)} }      .kspaslove-float { transform-origin: 60px 30px; animation: kspaslovefloat 2.4s ease-in-out infinite ; }
+      @keyframes kspaslovefloat { 0%,100%{transform:translateY(0) scale(0.9);opacity:0.6}50%{transform:translateY(-7px) scale(1.15);opacity:1} }      .kspaslove-pulse { transform-origin: 60px 60px; animation: kspaslovepulse 1.6s ease-in-out infinite ; }
+      @keyframes kspaslovepulse { 0%,100%{transform:scale(0.9);opacity:0.7}50%{transform:scale(1.14);opacity:1} }      .kspaslove-shake { transform-origin: 60px 60px; animation: kspasloveshake 0.28s linear infinite ; }
+      @keyframes kspasloveshake { 0%,100%{transform:translateX(0)}25%{transform:translateX(-1.6px)}75%{transform:translateX(1.6px)} }      .kspaslove-spin { transform-origin: 60px 30px; animation: kspaslovespin 1.8s linear infinite ; }
+      @keyframes kspaslovespin { 0%{transform:rotate(0deg)}100%{transform:rotate(360deg)} }      .kspaslove-backspin { transform-origin: 60px 30px; animation: kspaslovebackspin 2.1s linear infinite reverse ; }
+      @keyframes kspaslovebackspin { 0%{transform:rotate(0deg)}100%{transform:rotate(360deg)} }      .kspaslove-fall { transform-origin: 60px 20px; animation: kspaslovefall 2.2s ease-in-out infinite ; }
+      @keyframes kspaslovefall { 0%{opacity:0;transform:translateY(-8px) rotate(0deg)}30%,70%{opacity:1;transform:translateY(2px) rotate(20deg)}100%{opacity:0;transform:translateY(12px) rotate(50deg)} }
+    </style>
+  </defs>
+<g class="kspaslove-wrap">
+
+
+  <g class="kspaslove_ast-float">
+    <rect x="33" y="64" width="54" height="34" rx="10" fill="#64748b" stroke="#1e293b" stroke-width="2"/>
+    <g class="kspaslove_ast-jet">
+      <path d="M38 98 Q42 112 45 115 Q48 112 50 98 Z" fill="#f472b6" opacity="0.9"/>
+      <path d="M70 98 Q73 112 75 115 Q78 112 82 98 Z" fill="#f472b6" opacity="0.9"/>
+      <path d="M41 98 Q45 107 47 109 Q48 107 48 98 Z" fill="#fde047"/>
+      <path d="M72 98 Q75 107 76 109 Q78 107 79 98 Z" fill="#fde047"/>
+    </g>
+
+    <line x1="60" y1="18" x2="60" y2="9" stroke="#cbd5e1" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 60 7 C 60 3.5, 55 3.5, 55 7 C 55 10.5, 60 14, 60 14 C 60 14, 65 10.5, 65 7 C 65 3.5, 60 3.5, 60 7 Z" fill="#f472b6"/>
+
+    <path d="M39 74 C36 90, 41 104, 60 104 C79 104, 84 90, 81 74 Z" fill="url(#kspaslove_suit)" stroke="#1e293b" stroke-width="2.2"/>
+    <path d="M38 73 Q60 81 82 73" fill="none" stroke="url(#kspaslove_trim)" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="50" y="81" width="20" height="12" rx="3" fill="#1e293b" stroke="#f472b6" stroke-width="1.2"/>
+    <text x="60" y="90" font-family="Consolas, monospace" font-size="8" font-weight="900" fill="#f472b6" text-anchor="middle">♥ ♥</text>
+
+    <ellipse cx="49" cy="105" rx="8" ry="5.5" fill="url(#kspaslove_suit)" stroke="#1e293b" stroke-width="2"/>
+    <ellipse cx="71" cy="105" rx="8" ry="5.5" fill="url(#kspaslove_suit)" stroke="#1e293b" stroke-width="2"/>
+
+    <circle cx="60" cy="46" r="31" fill="url(#kspaslove_suit)" stroke="#1e293b" stroke-width="2.4"/>
+    <rect x="25" y="40" width="6" height="14" rx="3" fill="url(#kspaslove_trim)" stroke="#1e293b" stroke-width="1.8"/>
+    <rect x="89" y="40" width="6" height="14" rx="3" fill="url(#kspaslove_trim)" stroke="#1e293b" stroke-width="1.8"/>
+
+    <rect x="34" y="26" width="52" height="39" rx="19" fill="url(#kspaslove_visor)" stroke="#38bdf8" stroke-width="2.2"/>
+    <path d="M40 31 Q52 27 68 31" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Mat cuoi hanh phuc ^ ^ -->
+    <path d="M 41 48 Q 47 41 53 48" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 67 48 Q 73 41 79 48" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="40" cy="54" rx="4.8" ry="2.5" fill="#f472b6" opacity="0.9"/>
+    <ellipse cx="80" cy="54" rx="4.8" ry="2.5" fill="#f472b6" opacity="0.9"/>
+    <path d="M55 53 Q60 58 65 53" fill="none" stroke="#bae6fd" stroke-width="2.2" stroke-linecap="round"/>
+
+    <g class="kspaslove_ast-al">
+      <ellipse cx="40" cy="80" rx="6.5" ry="5" transform="rotate(24 40 80)" fill="url(#kspaslove_suit)" stroke="#1e293b" stroke-width="2"/>
+    </g>
+    <g class="kspaslove_ast-ar">
+      <ellipse cx="80" cy="80" rx="6.5" ry="5" transform="rotate(-24 80 80)" fill="url(#kspaslove_suit)" stroke="#1e293b" stroke-width="2"/>
+    </g>
+  </g>
+
+  <g class="kspaslove_h1">
+    <path d="M 18 32 C 18 28.5, 13 28.5, 13 32 C 13 35.5, 18 39, 18 39 C 18 39, 23 35.5, 23 32 C 23 28.5, 18 28.5, 18 32 Z" fill="#38bdf8"/>
+  </g>
+  <g class="kspaslove_h2">
+    <path d="M 102 30 C 102 26.5, 97 26.5, 97 30 C 97 33.5, 102 37, 102 37 C 102 37, 107 33.5, 107 30 C 107 26.5, 102 26.5, 102 30 Z" fill="#f472b6"/>
+  </g>
+
+</g>
+<g class="kspaslove-float" style="animation-delay:0.00s"><path d="M 22 41.2 C 15.239999999999998 34.96, 16.8 29.759999999999998, 22 33.92 C 27.2 29.759999999999998, 28.76 34.96, 22 41.2 Z" fill="#fb7185"/></g>
+<g class="kspaslove-float" style="animation-delay:0.45s"><path d="M 96 35.2 C 89.24 28.96, 90.8 23.759999999999998, 96 27.92 C 101.2 23.759999999999998, 102.76 28.96, 96 35.2 Z" fill="#fda4af"/></g>
+<g class="kspaslove-float" style="animation-delay:0.90s"><path d="M 104 59.2 C 97.24 52.96, 98.8 47.76, 104 51.92 C 109.2 47.76, 110.76 52.96, 104 59.2 Z" fill="#fb7185"/></g>
+<g class="kspaslove-float" style="animation-delay:1.35s"><path d="M 16 65.2 C 9.239999999999998 58.96, 10.8 53.76, 16 57.92 C 21.2 53.76, 22.76 58.96, 16 65.2 Z" fill="#fda4af"/></g>
+</svg>

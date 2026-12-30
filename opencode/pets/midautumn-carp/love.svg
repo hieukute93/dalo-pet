@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="kmicalove_mcBody" cx="45%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="48%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </radialGradient>
+    <radialGradient id="kmicalove_mcStarGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="60%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </radialGradient>
+    <style>
+      /* Xoa dau (Pet): Ca Chep Trung Thu nham mat cuoi hip, duoi vay manh, bong bong tim va den ong sao sang ruc */
+      .kmicalove_mc-happy { transform-origin: 58px 70px; animation: mcJoy 1.05s ease-in-out infinite; }
+      .kmicalove_mc-tail { transform-origin: 58px 98px; animation: mcTailFast 0.45s ease-in-out infinite alternate; }
+      .kmicalove_pet-hand { transform-origin: 58px 20px; animation: handPat 1.05s ease-in-out infinite; }
+      .kmicalove_h1 { animation: hRise 1.5s ease-out infinite; }
+      .kmicalove_h2 { animation: hRise 1.5s ease-out 0.55s infinite; }
+
+      @keyframes mcJoy {
+        0%, 100% { transform: translateY(0) rotate(-4deg); }
+        50% { transform: translateY(-5px) rotate(4deg); }
+      }
+      @keyframes mcTailFast { 0% { transform: rotate(-16deg); } 100% { transform: rotate(16deg); } }
+      @keyframes handPat {
+        0%, 100% { transform: translate(-4px, 0) rotate(-6deg); }
+        50% { transform: translate(5px, 4px) rotate(6deg); }
+      }
+      @keyframes hRise {
+        0% { opacity: 0; transform: translateY(6px) scale(0.5); }
+        30% { opacity: 1; }
+        100% { opacity: 0; transform: translateY(-20px) scale(1.15); }
+      }
+          .kmicalove-wrap { transform-origin: 60px 104px; animation: kmicalovewrap 2.2s ease-in-out infinite ; }
+      @keyframes kmicalovewrap { 0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)} }      .kmicalove-float { transform-origin: 60px 30px; animation: kmicalovefloat 2.4s ease-in-out infinite ; }
+      @keyframes kmicalovefloat { 0%,100%{transform:translateY(0) scale(0.9);opacity:0.6}50%{transform:translateY(-7px) scale(1.15);opacity:1} }      .kmicalove-pulse { transform-origin: 60px 60px; animation: kmicalovepulse 1.6s ease-in-out infinite ; }
+      @keyframes kmicalovepulse { 0%,100%{transform:scale(0.9);opacity:0.7}50%{transform:scale(1.14);opacity:1} }      .kmicalove-shake { transform-origin: 60px 60px; animation: kmicaloveshake 0.28s linear infinite ; }
+      @keyframes kmicaloveshake { 0%,100%{transform:translateX(0)}25%{transform:translateX(-1.6px)}75%{transform:translateX(1.6px)} }      .kmicalove-spin { transform-origin: 60px 30px; animation: kmicalovespin 1.8s linear infinite ; }
+      @keyframes kmicalovespin { 0%{transform:rotate(0deg)}100%{transform:rotate(360deg)} }      .kmicalove-backspin { transform-origin: 60px 30px; animation: kmicalovebackspin 2.1s linear infinite reverse ; }
+      @keyframes kmicalovebackspin { 0%{transform:rotate(0deg)}100%{transform:rotate(360deg)} }      .kmicalove-fall { transform-origin: 60px 20px; animation: kmicalovefall 2.2s ease-in-out infinite ; }
+      @keyframes kmicalovefall { 0%{opacity:0;transform:translateY(-8px) rotate(0deg)}30%,70%{opacity:1;transform:translateY(2px) rotate(20deg)}100%{opacity:0;transform:translateY(12px) rotate(50deg)} }
+    </style>
+  </defs>
+<g class="kmicalove-wrap">
+
+
+  <ellipse cx="58" cy="109" rx="30" ry="5" fill="#451a03" opacity="0.38"/>
+
+  <g class="kmicalove_mc-happy">
+    <g class="kmicalove_mc-tail">
+      <path d="M58 94 C42 104, 36 114, 48 114 C54 114, 57 107, 58 104 C59 107, 62 114, 68 114 C80 114, 74 104, 58 94 Z" fill="#f97316" stroke="#9a3412" stroke-width="1.8"/>
+    </g>
+    <path d="M48 32 Q58 18 68 32 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.8"/>
+    <circle cx="58" cy="26" r="3.5" fill="#fef08a"/>
+    <path d="M32 66 C18 62, 16 76, 32 78 Z" fill="#fb923c" stroke="#9a3412" stroke-width="1.8"/>
+    <path d="M84 66 C98 62, 100 76, 84 78 Z" fill="#fb923c" stroke="#9a3412" stroke-width="1.8"/>
+
+    <ellipse cx="58" cy="65" rx="28" ry="32" fill="url(#kmicalove_mcBody)" stroke="#7c2d12" stroke-width="2.3"/>
+    <ellipse cx="58" cy="74" rx="18" ry="19" fill="#fef3c7" opacity="0.88"/>
+    <path d="M48 70 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+
+    <path d="M36 59 Q24 55 22 48" fill="none" stroke="#facc15" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M80 59 Q92 55 94 48" fill="none" stroke="#facc15" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Mat cuoi ^ ^ -->
+    <path d="M40 52 Q46 44 52 52" fill="none" stroke="#451a03" stroke-width="3" stroke-linecap="round"/>
+    <path d="M64 52 Q70 44 76 52" fill="none" stroke="#451a03" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="37" cy="58" rx="5" ry="2.8" fill="#f43f5e" opacity="0.88"/>
+    <ellipse cx="79" cy="58" rx="5" ry="2.8" fill="#f43f5e" opacity="0.88"/>
+    <path d="M52 57 Q58 63 64 57" fill="none" stroke="#7c2d12" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Den ong sao -->
+    <line x1="26" y1="65" x2="18" y2="75" stroke="#92400e" stroke-width="2.2" stroke-linecap="round"/>
+    <polygon points="22,69 25,78 35,78 27,84 30,93 22,87 14,93 17,84 9,78 19,78" fill="url(#kmicalove_mcStarGlow)" stroke="#b91c1c" stroke-width="1.4" stroke-linejoin="round"/>
+  </g>
+
+  <g class="kmicalove_pet-hand">
+    <path d="M 44 22 C 44 15, 72 15, 72 22 C 72 27, 66 30, 58 30 C 50 30, 44 27, 44 22 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="1.4"/>
+  </g>
+
+  <g class="kmicalove_h1">
+    <path d="M 22 36 C 22 32.5, 17 32.5, 17 36 C 17 39.5, 22 43, 22 43 C 22 43, 27 39.5, 27 36 C 27 32.5, 22 32.5, 22 36 Z" fill="#fde047"/>
+  </g>
+  <g class="kmicalove_h2">
+    <path d="M 98 34 C 98 30.5, 93 30.5, 93 34 C 93 37.5, 98 41, 98 41 C 98 41, 103 37.5, 103 34 C 103 30.5, 98 30.5, 98 34 Z" fill="#fb7185"/>
+  </g>
+
+</g>
+<g class="kmicalove-float" style="animation-delay:0.00s"><path d="M 22 41.2 C 15.239999999999998 34.96, 16.8 29.759999999999998, 22 33.92 C 27.2 29.759999999999998, 28.76 34.96, 22 41.2 Z" fill="#fb7185"/></g>
+<g class="kmicalove-float" style="animation-delay:0.45s"><path d="M 96 35.2 C 89.24 28.96, 90.8 23.759999999999998, 96 27.92 C 101.2 23.759999999999998, 102.76 28.96, 96 35.2 Z" fill="#fda4af"/></g>
+<g class="kmicalove-float" style="animation-delay:0.90s"><path d="M 104 59.2 C 97.24 52.96, 98.8 47.76, 104 51.92 C 109.2 47.76, 110.76 52.96, 104 59.2 Z" fill="#fb7185"/></g>
+<g class="kmicalove-float" style="animation-delay:1.35s"><path d="M 16 65.2 C 9.239999999999998 58.96, 10.8 53.76, 16 57.92 C 21.2 53.76, 22.76 58.96, 16 65.2 Z" fill="#fda4af"/></g>
+</svg>
